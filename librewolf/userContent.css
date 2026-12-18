@@ -1,0 +1,35 @@
+
+/* =====================================
+   GLOBAL WEB - SQUARE EVERYTHING
+   ===================================== */
+
+/* Remove TODOS os cantos arredondados */
+*,
+*::before,
+*::after {
+    border-radius: 0 !important;
+}
+
+/* JetBrains Mono Nerd Font em todos os sites */
+*,
+*::before,
+*::after {
+    font-family: "JetBrainsMono Nerd Font", monospace !important;
+}
+
+/* Inputs e botões */
+input,
+textarea,
+select,
+button {
+    border-radius: 0 !important;
+}
+
+/* Imagens e vídeos */
+img,
+video,
+iframe,
+canvas {
+    border-radius: 0 !important;
+}
+
