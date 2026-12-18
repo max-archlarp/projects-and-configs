@@ -1,0 +1,112 @@
+{
+    "modules-left": [
+        "custom/arch",
+        "ext/workspaces",
+        "custom/sep",
+        "mpris"
+    ],
+    "modules-center": [
+        "clock"
+  ],
+
+    "modules-right": [
+        "custom/cpucat",
+        "custom/sep",
+        "wireplumber",
+        "custom/sep",
+        "cpu",
+        "custom/sep",
+        "memory",
+        "custom/sep",
+        "battery",
+        "custom/sep",
+        "tray"
+    ],
+
+    "ext/workspaces": {
+        "disable-scroll": false,
+        "all-outputs": true,
+        "warp-on-scroll": false,
+        "format": "{name}",
+        "persistent-workspaces": {
+            "*": 9
+        }
+    },
+
+    "custom/arch": {
+        "format": " >_&lt; ",
+        "interval": "once",
+        "tooltip": false
+    },
+
+    "custom/cpucat": {
+        "exec": "~/.config/waybar/scripts/catloop.sh"
+    },
+
+    "ext/window": {
+        "max-length": 40,
+        "seperate-outputs": false
+    },
+
+    "mpris": {
+        "format": " {artist} - {title}",
+        "format-paused": "󰐊 {artist} - {title}",
+        "max-length": 45,
+        "tooltip": true,
+    },
+
+    "wireplumber": {
+        "format": "vol: {volume}%",
+        "format-muted": "Muted",
+        "on-click": "pavucontrol"
+    },
+
+    "tray": {
+        "spacing": 10
+    },
+
+    "clock": {
+        "format-alt": "{:%Y-%m-%d}"
+    },
+
+    "cpu": {
+        "interval": 2, 
+        "format": "cpu: {usage}%",
+        "tooltip": false
+    },
+
+    "memory": {
+        "interval": 1,
+        "format": "ram: {used:.2f}GiB"
+    },
+
+    "disk": {
+        "interval": 1,
+        "path": "/",
+        "format": "Disk: {free}"
+    },
+
+    "battery": {
+        "states": {
+            "good": 95,
+            "warning": 30,
+            "critical": 15
+        },
+        "format": "{capacity}% {icon} {time}",
+        "format-plugged": "{capacity}% ",
+        "format-alt": "Bat {capacity}%",
+        "format-time": "{H}:{M}",
+        "format-icons": ["", "", "", "", ""]
+    },
+
+    "network": {
+        "format": "Connected",
+        "format-disconnected": "Disconnected ⚠"
+    },
+
+    "custom/sep": {
+        "format": "|",
+        "interval": "once"
+    }
+}
+```
