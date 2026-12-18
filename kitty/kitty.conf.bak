@@ -1,0 +1,11 @@
+background_opacity 0.85
+shell /usr/bin/fish
+
+foreground #BBBBBB
+background #191919
+
+selection_foreground #BBBBBB
+selection_background #404040
+
+cursor #C9C9C9
+cursor_text_color #191919
